@@ -1,0 +1,32 @@
+@startuml
+title Adaptive Imputation Meta-Learning\nResearch products and traceability
+
+skinparam shadowing false
+skinparam defaultTextAlignment center
+
+rectangle "Research inputs\n\nDatasets\nMeta-characteristics\nMCAR / MAR / MNAR\nImputation configurations\nDownstream tasks" as Inputs
+
+rectangle "PRODUCT 1\n\nReproducible experimental benchmark\n+\nTraceable meta-dataset" as P1
+
+rectangle "Meta-learning\n\nGrouped validation by source dataset\nAdaptive recommendation\nComparison with non-adaptive baselines" as Meta
+
+rectangle "PRODUCT 2\n\nAdaptive imputation recommender\n+\nExperimental validation" as P2
+
+rectangle "Scientific synthesis\n\nInterpretation\nRobustness\nLimitations\nReproducibility evidence" as Synthesis
+
+rectangle "PRODUCT 3\n\nScientific communication\n+\nReproducibility package" as P3
+
+Inputs --> P1
+P1 --> Meta
+Meta --> P2
+P2 --> Synthesis
+Synthesis --> P3
+
+rectangle "Transversal principles\n\nReproducibility | Traceability | Leakage prevention\nData governance | Explicit configuration | No fabricated results" as Principles
+
+Principles ..> P1
+Principles ..> Meta
+Principles ..> P2
+Principles ..> P3
+
+@enduml

@@ -1,0 +1,33 @@
+# ============================================================
+# Text normalization
+# ============================================================
+
+* text=auto
+
+*.md       text eol=lf
+*.txt      text eol=lf
+*.py       text eol=lf
+*.R        text eol=lf
+*.r        text eol=lf
+*.yaml     text eol=lf
+*.yml      text eol=lf
+*.json     text eol=lf
+*.toml     text eol=lf
+*.ini      text eol=lf
+*.cfg      text eol=lf
+*.cff      text eol=lf
+*.puml     text eol=lf
+*.tex      text eol=lf
+*.bib      text eol=lf
+*.ps1      text eol=crlf
+
+# Binary formats
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.gif      binary
+*.webp     binary
+*.ico      binary
+*.zip      binary
+*.gz       binary
+*.7z       binary

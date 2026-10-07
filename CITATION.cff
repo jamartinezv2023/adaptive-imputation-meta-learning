@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it using the metadata below."
+title: "Adaptive Imputation Meta-Learning"
+type: software
+authors:
+  - family-names: "Martínez Valdés"
+    given-names: "José Alfredo"
+repository-code: "https://github.com/jamartinezv2023/adaptive-imputation-meta-learning"
+abstract: >-
+  Research repository for the design and experimental evaluation of an
+  adaptive meta-learning approach to recommend missing-data imputation
+  techniques using dataset meta-characteristics and missingness scenarios.
